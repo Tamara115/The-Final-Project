@@ -1,0 +1,7 @@
+<suite name="AUTOMATION FINAL PROJECT">
+    <test name="WEB +API TESTING">
+        <classes>
+            <class name="store.veli.Runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>
